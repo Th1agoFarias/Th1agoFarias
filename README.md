@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/digital-basement.gif" alt="Thiago Farias — Digital Basement, 1998 edition. Data pipelines and underground hip-hop." width="840" />
+  <img src="assets/digital-basement.svg" alt="Thiago Farias — Digital Basement, 1998 edition. Data pipelines and underground hip-hop." width="840" />
 </p>
 
 <p align="center">
