@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-label="The Digital Basement — Thiago Farias, 1998 edition">
+<defs><pattern id="scan" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 5H8" stroke="#50784d" stroke-opacity=".18"/></pattern></defs>
+<rect x="4" y="4" width="832" height="312" fill="#b9b9b9" stroke="#f0f0e9" stroke-width="3"/><rect x="9" y="9" width="822" height="302" fill="#15141a" stroke="#74747b" stroke-width="2"/>
+<rect x="13" y="13" width="814" height="32" fill="#30254e"/>
+<g font-family="monospace" font-size="19" font-weight="bold" fill="#e8d4aa"><text x="21" y="35">BASEMENT.EXE  -  DIGITAL BBS</text></g>
+<g fill="#c0c0c0" stroke="#f4f4f4" stroke-width="2"><rect x="741" y="17" width="22" height="22"/><rect x="769" y="17" width="22" height="22"/><rect x="797" y="17" width="22" height="22"/></g>
+<g stroke="#42424b" stroke-width="3" fill="none"><path d="M746 34h12"/><rect x="774" y="22" width="12" height="12"/><path d="M802 22l12 12m0-12l-12 12"/></g>
+<rect x="14" y="51" width="812" height="251" fill="#101713" stroke="#85877f" stroke-width="3"/><rect x="16" y="53" width="808" height="247" fill="url(#scan)"/>
+<g font-family="'Courier New',monospace" font-weight="bold">
+<text x="33" y="98" font-size="36" fill="#9ff979">THE DIGITAL BASEMENT</text>
+<text x="33" y="138" font-size="27" fill="#e8d4aa">THIAGO FARIAS</text>
+<text x="33" y="170" font-size="20" fill="#b7c5b1">DATA ENGINEERING / ETL / SQL</text>
+<text x="33" y="198" font-size="19" fill="#b2a6c6">EST. 1998 STYLE  //  ONLINE</text>
+<text x="33" y="238" font-size="20" fill="#9ff979">C:\BASEMENT&gt; run pipeline</text>
+<text x="33" y="264" font-size="20" fill="#9ff979">STATUS: BUILDING...</text>
+<rect x="255" y="248" width="12" height="19" fill="#9ff979"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.49;.5;.99;1" dur="1.2s" repeatCount="indefinite"/></rect>
+<text x="33" y="295" font-size="16" fill="#829981">BBS MODE  /  56K  /  SIDE A</text>
+</g>
+<g transform="translate(579 107)">
+<rect width="214" height="130" fill="#827e79" stroke="#e8d4aa" stroke-width="2"/>
+<rect x="6" y="6" width="202" height="118" fill="#827e79" stroke="#39343f" stroke-width="3"/>
+<rect x="15" y="13" width="184" height="42" fill="#e5c997"/>
+<g font-family="monospace" font-size="16" font-weight="bold" fill="#42352c"><text x="22" y="31">SIDE A  //  98</text><text x="22" y="51">MF DOOM</text></g>
+<rect x="22" y="60" width="170" height="36" fill="#24222b" stroke="#b2a6c6" stroke-width="2"/>
+<g fill="#d9cfb7"><circle cx="60" cy="78" r="15"/><circle cx="154" cy="78" r="15"/></g>
+<g fill="#24222b" stroke="#24222b" stroke-width="3">
+<g><circle cx="60" cy="78" r="7"/><path d="M60 66v24M48 78h24"/><animateTransform attributeName="transform" type="rotate" from="0 60 78" to="360 60 78" dur="3s" repeatCount="indefinite"/></g>
+<g><circle cx="154" cy="78" r="7"/><path d="M154 66v24M142 78h24"/><animateTransform attributeName="transform" type="rotate" from="0 154 78" to="360 154 78" dur="3s" repeatCount="indefinite"/></g></g>
+<path d="M67 103h80l14 18H51Z" fill="#453e50" stroke="#b2a6c6"/>
+<text x="2" y="157" font-family="monospace" font-weight="bold" font-size="18" fill="#b2a6c6">NOW PLAYING</text>
+</g></svg>
