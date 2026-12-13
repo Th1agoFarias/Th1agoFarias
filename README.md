@@ -1,109 +1,82 @@
-# Hey ho! Let’s go! 👋
+<p align="center">
+  <img src="assets/digital-basement.gif" alt="Thiago Farias — Digital Basement, 1998 edition. Data pipelines and underground hip-hop." width="840" />
+</p>
 
-## Thiago Farias
+<p align="center">
+  <a href="#01--about">[ ABOUT ]</a> · <a href="#02--tech-stack">[ STACK ]</a> · <a href="#03--projects">[ PROJECTS ]</a> · <a href="#04--currently-learning">[ STUDIES ]</a> · <a href="https://www.linkedin.com/in/thiago-farias-thiagofarias/">[ CONTACT ]</a>
+</p>
 
-**Python · SQL · Power BI · Machine Learning**
+## 01 / ABOUT
 
-Uso este GitHub para documentar o que estou construindo e estudando em dados.
+```text
+C:\BASEMENT> whoami
 
-Em vez de concentrar tudo em notebooks, tento levar os projetos para **pipelines, módulos Python, SQL e validações reproduzíveis** quando isso faz sentido.
+NAME ........ Thiago Farias
+WORK ........ Salesforce Developer / ETL
+FOCUS ....... Data Engineering
+LOCATION .... Rio de Janeiro, BR
+ON REPEAT ... MF DOOM
+STATUS ...... Building data pipelines
+```
 
-Hoje meu foco de estudo está em **Machine Learning para dados tabulares**, principalmente classificação, preprocessing, Cross Validation, métricas, threshold e feature engineering.
+Trabalho com desenvolvimento Salesforce, processamento, cargas e transformação de dados. Uso este GitHub para documentar projetos de engenharia de dados, análise e machine learning, com foco em código organizado, qualidade e pipelines reproduzíveis.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/thiago-farias-thiagofarias/)
+<p align="center"><img src="assets/signal.svg" width="840" alt="Retro signal divider" /></p>
 
----
+## 02 / TECH STACK
 
-## 🛠️ Stack
+| MODULE | TOOLS |
+| :--- | :--- |
+| `01 // CODE` | Python · SQL · Apex |
+| `02 // PIPELINES` | Prefect · ETL / ELT · dbt |
+| `03 // STORAGE` | BigQuery · DuckDB · Parquet |
+| `04 // INFRA` | Docker · Git · RustFS |
+| `05 // ANALYTICS` | Pandas · Power BI · QuickSight · Microsoft Fabric |
+| `06 // ML` | Scikit-learn · Random Forest |
 
-**Linguagens e análise**  
-Python • SQL • Pandas
+<p align="center"><img src="assets/signal.svg" width="840" alt="Retro signal divider" /></p>
 
-**Business Intelligence**  
-Power BI • Amazon QuickSight • Microsoft Fabric
+## 03 / PROJECTS
 
-**Machine Learning**  
-Scikit-learn • classificação • pré-processamento • avaliação de modelos
+```text
+C:\BASEMENT\PROJECTS> dir
+```
 
-**Dados e pipelines**  
-BigQuery • ETL • automação e validação de dados
+| FILE | DESCRIPTION |
+| :--- | :--- |
+| [01. CGU / Terceirizados](https://github.com/Th1agoFarias/pipeline-terceirizados-cgu) | Pipeline ELT com Prefect, dbt, DuckDB, Parquet, Docker, API REST e testes de qualidade. |
+| [02. Censo Escolar](https://github.com/Th1agoFarias/Projeto-Censo-Escolar) | ETL modular, camadas raw e processed e testes de integração. |
+| [03. Licitações Públicas](https://github.com/Th1agoFarias/Analise-Licitacoes-Publicas-CGU) | Análise de dados públicos com BigQuery, SQL e Python. |
+| [04. AdventureWorks](https://github.com/Th1agoFarias/Projeto-Dashboard-AdventuresWorks) | Dashboard de KPIs com SQL, Python e visualização de dados. |
+| [05. OULAD](https://github.com/Th1agoFarias/Random-Forest-OULAD) | Pipeline de classificação de evasão estudantil com Random Forest. |
 
----
+**FEATURED RELEASE // CGU DATA PIPELINE**
 
-## 🚀 Projetos em destaque
+```text
+SOURCE      RAW          BRONZE        SILVER       GOLD
+  CGU --> Parquet ----> DuckDB -----> dbt -------> API REST
+              |                         |
+         Idempotency               Data tests
+```
 
-### 🧠 Previsão de Evasão Estudantil — OULAD
+[Explore the repository >>](https://github.com/Th1agoFarias/pipeline-terceirizados-cgu)
 
-Pipeline de Machine Learning para analisar e prever evasão estudantil utilizando o **Open University Learning Analytics Dataset (OULAD)**.
+<p align="center"><img src="assets/signal.svg" width="840" alt="Retro signal divider" /></p>
 
-O projeto possui uma estrutura separada entre notebooks e código-fonte, com etapas de carregamento de features, pré-processamento e treinamento do modelo.
+## 04 / CURRENTLY LEARNING
 
-**Principais pontos:**
-- Machine Learning com Random Forest
-- pipeline de pré-processamento e treinamento
-- organização em `src/`, `notebooks/` e `model/`
-- análise exploratória e avaliação dos resultados
+```text
+[ RUNNING ] SQL for Data Engineering
+[ RUNNING ] Data modeling & dbt
+[ RUNNING ] BigQuery & query optimization
+[ RUNNING ] Orchestration & data quality
+[ SIDE B  ] Machine learning for tabular data
+```
 
-🔗 [Ver projeto](https://github.com/Th1agoFarias/Random-Forest-OULAD)
+## 05 / CONTACT
 
----
+[LinkedIn](https://www.linkedin.com/in/thiago-farias-thiagofarias/) · [GitHub](https://github.com/Th1agoFarias)
 
-### 📊 Análise de Licitações Públicas — CGU | Base dos Dados
-
-Análise de dados de licitações públicas brasileiras com foco em transformar grandes volumes de dados em informações úteis para análise de mercado e tomada de decisão.
-
-**Principais pontos:**
-- consultas e análise em larga escala com BigQuery SQL
-- manipulação e análise com Python e Pandas
-- exploração de dados públicos da CGU por meio da Base dos Dados
-
-🔗 [Ver projeto](https://github.com/Th1agoFarias/Analise-Licitacoes-Publicas-CGU)
-
----
-
-### ⚙️ Pipeline ETL — Censo Escolar
-
-Projeto voltado ao processamento e análise de dados do **Censo Escolar**, utilizando uma estrutura de ETL com preocupação com qualidade e consistência dos dados.
-
-**Principais pontos:**
-- etapas de extração, transformação e carregamento
-- organização dos dados em camadas `raw` e `processed`
-- testes de extração, transformação, carregamento e integração
-- código organizado em módulos
-
-🔗 [Ver projeto](https://github.com/Th1agoFarias/Projeto-Censo-Escolar)
-
----
-
-### 📈 Dashboard de Dados — AdventureWorks
-
-Aplicação interativa para análise de dados e acompanhamento de KPIs, conectando consultas SQL, processamento em Python e visualizações em dashboard.
-
-**Principais pontos:**
-- consultas SQL
-- separação entre conexão, transformação e visualização
-- cálculo de KPIs
-- aplicação organizada em módulos Python
-
-🔗 [Ver projeto](https://github.com/Th1agoFarias/Projeto-Dashboard-AdventuresWorks)
-
----
-
-## 📚 Atualmente estudando
-
-Aprofundando conhecimentos em **Machine Learning para dados tabulares**, com foco em:
-
-- pipelines de pré-processamento
-- classificação
-- Cross Validation
-- prevenção de overfitting
-- métricas como Precision, Recall, F1 e ROC-AUC
-- escolha e interpretação de threshold
-
----
-
-## 📫 Contato
-
-Se quiser conversar sobre dados, projetos ou oportunidades profissionais:
-
-🔗 [LinkedIn](https://www.linkedin.com/in/thiago-farias-thiagofarias/)
+<p align="center"><img src="assets/signal.svg" width="840" alt="Retro signal divider" /></p>
+<p align="center"><samp>END OF TRANSMISSION // KEEP THE DATA FLOWING.</samp></p>
+<p align="center"><samp>MADE FOR THE WEB OF '98</samp></p>
