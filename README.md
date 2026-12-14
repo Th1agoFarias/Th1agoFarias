@@ -50,14 +50,14 @@ C:\BASEMENT\PROJECTS> dir
 
 <p align="center"><img src="assets/signal.svg" width="840" alt="Retro signal divider" /></p>
 
-## 04 / CURRENTLY LEARNING
+## 04 / ATULAMENTE APRENDENDO 
 
 ```text
 [ RUNNING ] SQL for Data Engineering
 [ RUNNING ] Data modeling & dbt
-[ RUNNING ] BigQuery & query optimization
-[ RUNNING ] Orchestration & data quality
-[ SIDE B  ] Machine learning for tabular data
+[ RUNNING ] BigQuery 
+[ RUNNING ] 
+[ SIDE B  ] 
 ```
 
 ## 05 / CONTACT
