@@ -45,12 +45,6 @@ C:\BASEMENT\PROJECTS> dir
 
 **FEATURED RELEASE // CGU DATA PIPELINE**
 
-```text
-SOURCE      RAW          BRONZE        SILVER       GOLD
-  CGU --> Parquet ----> DuckDB -----> dbt -------> API REST
-              |                         |
-         Idempotency               Data tests
-```
 
 [Explore the repository >>](https://github.com/Th1agoFarias/pipeline-terceirizados-cgu)
 
@@ -72,4 +66,3 @@ SOURCE      RAW          BRONZE        SILVER       GOLD
 
 <p align="center"><img src="assets/signal.svg" width="840" alt="Retro signal divider" /></p>
 <p align="center"><samp>END OF TRANSMISSION // KEEP THE DATA FLOWING.</samp></p>
-<p align="center"><samp>MADE FOR THE WEB OF '98</samp></p>
