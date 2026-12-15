@@ -40,7 +40,7 @@ C:\BASEMENT\PROJECTS> dir
 
 | FILE | DESCRIPTION |
 | :--- | :--- |
-| [01. CGU / Terceirizados](https://github.com/Th1agoFarias/pipeline-terceirizados-cgu) | Pipeline ELT com Prefect, dbt, DuckDB, Parquet, Docker, API REST e testes de qualidade. |
+| [01. CGU / Terceirizados](https://github.com/Th1agoFarias/pipeline-terceirizados-cgu) | Pipeline ELT com Prefect, dbt, DuckDB, Parquet, Docker, API REST |
 | [05. OULAD](https://github.com/Th1agoFarias/Random-Forest-OULAD) | Pipeline de classificação de evasão estudantil com Random Forest. |
 
 **FEATURED RELEASE // CGU DATA PIPELINE**
