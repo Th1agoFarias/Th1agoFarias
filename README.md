@@ -26,7 +26,7 @@ ON REPEAT ... MF DOOM
 | `01 // CODE` | Python · SQL · Apex |
 | `02 // PIPELINES` | Prefect · ETL / ELT · dbt |
 | `03 // STORAGE` | BigQuery · DuckDB · Parquet |
-| `04 // INFRA` | Docker · Git · RustFS |
+| `04 // INFRA` | Docker · Git |
 | `05 // ANALYTICS` | Pandas · Power BI · QuickSight · Microsoft Fabric |
 
 
